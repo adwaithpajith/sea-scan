@@ -1,25 +1,25 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-10 21:47 UTC
+# Auto-updated by GitHub Actions on 2026-12-11 22:44 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (7.5, "No specific advisory mentions for Bab el-Mandeb in current sources."),
-    "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (9.5, "\"Pentagon Estimates Cost of Iran War & Blockade at $47 Billion\" — scan 10 Dec 2026 21:47 UTC: 2 critical + 2 elevated keyword matches."),
-    "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
+    "Bab el-Mandeb": (9.0, "\"Houthi Assault on Taiz Fails but Pressure on Saudis Builds\" — scan 11 Dec 2026 22:44 UTC: 2 critical + 1 elevated keyword matches."),
+    "Suez Canal": (4.3, "\"Russian Cargo Fleet Exits the Mediterranean Through the Suez Canal\" — scan 11 Dec 2026 22:44 UTC: 1 critical + 1 elevated keyword matches."),
+    "Strait of Hormuz": (8.8, "\"Sanctioned Iranian Cargo Ship Loses Boxes Overboard in Kenyan Port\" — scan 11 Dec 2026 22:44 UTC: 1 critical + 1 elevated keyword matches."),
+    "Strait of Malacca": (3.8, "\"ClassNK Certifies Its First HKC Ship Recycling Facility in Indonesia\" — scan 11 Dec 2026 22:44 UTC: 1 critical + 0 elevated keyword matches."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (7.0, "\"Turkish Freighter Runs Aground Off Russian Beach Resort\" — scan 10 Dec 2026 21:47 UTC: 2 critical + 0 elevated keyword matches."),
-    "Panama Canal": (2.8, "\"Record El Niño Puts Panama Canal Capacity at Risk Into 2027\" — scan 10 Dec 2026 21:47 UTC: 1 critical + 2 elevated keyword matches."),
+    "Bosphorus Strait": (6.3, "\"Russian Cargo Fleet Exits the Mediterranean Through the Suez Canal\" — scan 11 Dec 2026 22:44 UTC: 1 critical + 0 elevated keyword matches."),
+    "Panama Canal": (2.8, "\"MSC, Maersk and CMA CGM Shortlisted for Panama Canal’s $2.6 Billion Port Expansion\" — scan 11 Dec 2026 22:44 UTC: 1 critical + 1 elevated keyword matches."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
     "Tsugaru Strait": (1.5, "North Korea missile activity in region; Japan-controlled."),
     "Cape Horn": (1.0, "No conflict risk; extreme weather risk only."),
     "Strait of Magellan": (1.0, "Stable, Chile-controlled."),
-    "Danish Straits": (3.8, "\"NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea\" — scan 10 Dec 2026 21:47 UTC: 1 critical + 0 elevated keyword matches."),
+    "Danish Straits": (3.0, "No specific advisory mentions for Danish Straits in current sources."),
 }
 
 

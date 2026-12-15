@@ -1,19 +1,19 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-13 20:45 UTC
+# Auto-updated by GitHub Actions on 2026-12-15 00:10 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (9.0, "Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy: \"Another incident was reported in the western reaches of the Gulf of Aden, marking the second time this week that a commercial vessel reported being ap...\" — scan 13 Dec 2026 20:45 UTC: 2 critical + 0 elevated keyword matches."),
-    "Suez Canal": (3.5, "\"Global Trade Chases AI Demand With Suez Transits Nearing Normal\" — scan 13 Dec 2026 20:45 UTC: 0 critical + 0 elevated keyword matches."),
-    "Strait of Hormuz": (8.0, "\"Sanctioned Iranian Cargo Ship Loses Boxes Overboard in Kenyan Port\" — scan 13 Dec 2026 20:45 UTC: 0 critical + 0 elevated keyword matches."),
+    "Bab el-Mandeb": (7.5, "No specific advisory mentions for Bab el-Mandeb in current sources."),
+    "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
+    "Strait of Hormuz": (9.5, "\"Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock\" — scan 15 Dec 2026 00:10 UTC: 2 critical + 1 elevated keyword matches."),
     "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (6.3, "\"In a War, China-Russia Cooperation Could Stretch Japan's Defenses\" — scan 13 Dec 2026 20:45 UTC: 1 critical + 0 elevated keyword matches."),
-    "Panama Canal": (2.0, "\"Panama Canal Qualifies MSC, Maersk, and CMA CGM to Bid for New Terminals\" — scan 13 Dec 2026 20:45 UTC: 0 critical + 0 elevated keyword matches."),
+    "Bosphorus Strait": (7.0, "\"Op-Ed: Before the Next Black Sea Grain Deal, Ask Insurers for Two Quotes\" — scan 15 Dec 2026 00:10 UTC: 2 critical + 0 elevated keyword matches."),
+    "Panama Canal": (2.8, "\"SSA Marine Celebrates 3M TEU Milestone at Terminal in Panama\" — scan 15 Dec 2026 00:10 UTC: 1 critical + 0 elevated keyword matches."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
     "Tsugaru Strait": (1.5, "North Korea missile activity in region; Japan-controlled."),

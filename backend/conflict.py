@@ -1,25 +1,25 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-20 11:29 UTC
+# Auto-updated by GitHub Actions on 2026-12-21 13:59 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (9.0, "\"Oil Targeted in the Houthi Ports of Salif and Ras Isa\" — scan 20 Dec 2026 11:29 UTC: 3 critical + 2 elevated keyword matches."),
+    "Bab el-Mandeb": (10.0, "\"Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation\" — scan 21 Dec 2026 13:59 UTC: 4 critical + 1 elevated keyword matches."),
     "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (9.5, "\"Iranian Attacks on Shipping Hit Record Levels\" — scan 20 Dec 2026 11:29 UTC: 3 critical + 2 elevated keyword matches."),
+    "Strait of Hormuz": (9.5, "\"U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge\" — scan 21 Dec 2026 13:59 UTC: 3 critical + 1 elevated keyword matches."),
     "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (8.0, "\"Three Vessels Struck off Romania as Russia Accelerates Attacks Before Truce\" — scan 20 Dec 2026 11:29 UTC: 4 critical + 1 elevated keyword matches."),
+    "Bosphorus Strait": (8.0, "\"Boluda Towage Buys Ukraine's Biggest Tug Company\" — scan 21 Dec 2026 13:59 UTC: 4 critical + 0 elevated keyword matches."),
     "Panama Canal": (2.0, "No specific advisory mentions for Panama Canal in current sources."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
     "Tsugaru Strait": (1.5, "North Korea missile activity in region; Japan-controlled."),
     "Cape Horn": (1.0, "No conflict risk; extreme weather risk only."),
     "Strait of Magellan": (1.0, "Stable, Chile-controlled."),
-    "Danish Straits": (3.8, "Wärtsilä to Acquire Machining Operations From Konepaja Häkkinen: \"Technology group Wärtsilä has agreed to acquire engine block machining operations from Finland-based Konepaja Häkkinen. This strategic acquisition is...\" — scan 20 Dec 2026 11:29 UTC: 1 critical + 1 elevated keyword matches."),
+    "Danish Straits": (3.0, "No specific advisory mentions for Danish Straits in current sources."),
 }
 
 

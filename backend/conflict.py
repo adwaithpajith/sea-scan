@@ -1,18 +1,18 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-21 13:59 UTC
+# Auto-updated by GitHub Actions on 2026-12-22 13:19 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (10.0, "\"Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation\" — scan 21 Dec 2026 13:59 UTC: 4 critical + 1 elevated keyword matches."),
-    "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (9.5, "\"U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge\" — scan 21 Dec 2026 13:59 UTC: 3 critical + 1 elevated keyword matches."),
-    "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
+    "Bab el-Mandeb": (9.0, "\"Houthi Strike Kills One Worker at Saudi Port of Jazan\" — scan 22 Dec 2026 13:19 UTC: 3 critical + 1 elevated keyword matches."),
+    "Suez Canal": (4.3, "\"Report: Suez Route Has Regained Half of East-West Boxship Traffic\" — scan 22 Dec 2026 13:19 UTC: 1 critical + 1 elevated keyword matches."),
+    "Strait of Hormuz": (9.5, "\"Iran Turns to Caspian Trade Route as US Tries to Expand Blockade\" — scan 22 Dec 2026 13:19 UTC: 2 critical + 1 elevated keyword matches."),
+    "Strait of Malacca": (3.8, "\"Malaysian Ro/Ro Allides With New Ferry Terminal Just Before Inauguration\" — scan 22 Dec 2026 13:19 UTC: 1 critical + 1 elevated keyword matches."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (8.0, "\"Boluda Towage Buys Ukraine's Biggest Tug Company\" — scan 21 Dec 2026 13:59 UTC: 4 critical + 0 elevated keyword matches."),
+    "Bosphorus Strait": (7.0, "\"Romania Says It Has Proof of Russian Attacks on Black Sea Shipping\" — scan 22 Dec 2026 13:19 UTC: 2 critical + 1 elevated keyword matches."),
     "Panama Canal": (2.0, "No specific advisory mentions for Panama Canal in current sources."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),

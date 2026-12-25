@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24T13:04:28.690646",
+  "last_updated": "2026-12-25T12:56:06.053146",
   "sources_used": [
     "MARAD",
     "Maritime Executive",
     "gCaptain",
     "UKMTO"
   ],
-  "text_chars": 8992,
+  "text_chars": 8915,
   "changes_detected": 6,
   "changes": [
     "Bab el-Mandeb: 7.5 -> 9.0",
@@ -14,7 +14,7 @@
     "Luzon Strait: 4.0 -> 4.2",
     "Bosphorus Strait: 5.5 -> 7.0",
     "Panama Canal: 2.0 -> 2.8",
-    "Danish Straits: 3.0 -> 3.8"
+    "Danish Straits: 3.0 -> 4.5"
   ],
   "scores": {
     "Bab el-Mandeb": 9.0,
@@ -31,6 +31,6 @@
     "Tsugaru Strait": 1.5,
     "Cape Horn": 1.0,
     "Strait of Magellan": 1.0,
-    "Danish Straits": 3.8
+    "Danish Straits": 4.5
   }
 }

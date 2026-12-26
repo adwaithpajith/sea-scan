@@ -1,27 +1,25 @@
 {
-  "last_updated": "2026-12-25T12:56:06.053146",
+  "last_updated": "2026-12-26T12:16:17.202106",
   "sources_used": [
     "MARAD",
     "Maritime Executive",
     "gCaptain",
     "UKMTO"
   ],
-  "text_chars": 8915,
-  "changes_detected": 6,
+  "text_chars": 8970,
+  "changes_detected": 4,
   "changes": [
-    "Bab el-Mandeb: 7.5 -> 9.0",
     "Strait of Hormuz: 8.0 -> 9.5",
-    "Luzon Strait: 4.0 -> 4.2",
     "Bosphorus Strait: 5.5 -> 7.0",
     "Panama Canal: 2.0 -> 2.8",
     "Danish Straits: 3.0 -> 4.5"
   ],
   "scores": {
-    "Bab el-Mandeb": 9.0,
+    "Bab el-Mandeb": 7.5,
     "Suez Canal": 3.5,
     "Strait of Hormuz": 9.5,
     "Strait of Malacca": 3.0,
-    "Luzon Strait": 4.2,
+    "Luzon Strait": 4.0,
     "Strait of Gibraltar": 1.5,
     "Dover Strait": 1.0,
     "Bosphorus Strait": 7.0,

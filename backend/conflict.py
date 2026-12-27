@@ -1,5 +1,5 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-26 12:16 UTC
+# Auto-updated by GitHub Actions on 2026-12-27 12:30 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
@@ -7,19 +7,19 @@
 CHOKEPOINT_RISK = {
     "Bab el-Mandeb": (7.5, "No specific advisory mentions for Bab el-Mandeb in current sources."),
     "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (9.5, "\"Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market\" — scan 26 Dec 2026 12:16 UTC: 3 critical + 1 elevated keyword matches."),
+    "Strait of Hormuz": (9.5, "\"Iran Designates Australian Navy As ‘Terrorist Organization’\" — scan 27 Dec 2026 12:30 UTC: 3 critical + 0 elevated keyword matches."),
     "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (7.0, "\"Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone\" — scan 26 Dec 2026 12:16 UTC: 2 critical + 1 elevated keyword matches."),
-    "Panama Canal": (2.8, "\"U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July\" — scan 26 Dec 2026 12:16 UTC: 1 critical + 1 elevated keyword matches."),
+    "Bosphorus Strait": (7.0, "\"Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone\" — scan 27 Dec 2026 12:30 UTC: 2 critical + 0 elevated keyword matches."),
+    "Panama Canal": (2.0, "No specific advisory mentions for Panama Canal in current sources."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
     "Tsugaru Strait": (1.5, "North Korea missile activity in region; Japan-controlled."),
     "Cape Horn": (1.0, "No conflict risk; extreme weather risk only."),
     "Strait of Magellan": (1.0, "Stable, Chile-controlled."),
-    "Danish Straits": (4.5, "\"EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions\" — scan 26 Dec 2026 12:16 UTC: 2 critical + 2 elevated keyword matches."),
+    "Danish Straits": (3.0, "No specific advisory mentions for Danish Straits in current sources."),
 }
 
 

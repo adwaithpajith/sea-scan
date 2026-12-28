@@ -1,25 +1,25 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-27 12:30 UTC
+# Auto-updated by GitHub Actions on 2026-12-28 15:21 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (7.5, "No specific advisory mentions for Bab el-Mandeb in current sources."),
+    "Bab el-Mandeb": (9.0, "\"Houthi Supply Chain Skirts Customs Controls in Djibouti\" — scan 28 Dec 2026 15:21 UTC: 3 critical + 0 elevated keyword matches."),
     "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (9.5, "\"Iran Designates Australian Navy As ‘Terrorist Organization’\" — scan 27 Dec 2026 12:30 UTC: 3 critical + 0 elevated keyword matches."),
-    "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
+    "Strait of Hormuz": (9.5, "\"Iran Designates Australian Navy As ‘Terrorist Organization’\" — scan 28 Dec 2026 15:21 UTC: 3 critical + 0 elevated keyword matches."),
+    "Strait of Malacca": (3.8, "\"Indonesia is Creating a State-Owned Shipping Giant\" — scan 28 Dec 2026 15:21 UTC: 1 critical + 0 elevated keyword matches."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (7.0, "\"Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone\" — scan 27 Dec 2026 12:30 UTC: 2 critical + 0 elevated keyword matches."),
+    "Bosphorus Strait": (7.0, "\"Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable\" — scan 28 Dec 2026 15:21 UTC: 3 critical + 0 elevated keyword matches."),
     "Panama Canal": (2.0, "No specific advisory mentions for Panama Canal in current sources."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
     "Tsugaru Strait": (1.5, "North Korea missile activity in region; Japan-controlled."),
     "Cape Horn": (1.0, "No conflict risk; extreme weather risk only."),
     "Strait of Magellan": (1.0, "Stable, Chile-controlled."),
-    "Danish Straits": (3.0, "No specific advisory mentions for Danish Straits in current sources."),
+    "Danish Straits": (3.8, "\"Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable\" — scan 28 Dec 2026 15:21 UTC: 1 critical + 1 elevated keyword matches."),
 }
 
 

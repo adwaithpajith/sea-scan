@@ -1,25 +1,25 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-29 14:23 UTC
+# Auto-updated by GitHub Actions on 2026-12-30 13:30 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (10.0, "\"Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis\" — scan 29 Dec 2026 14:23 UTC: 5 critical + 2 elevated keyword matches."),
+    "Bab el-Mandeb": (7.5, "No specific advisory mentions for Bab el-Mandeb in current sources."),
     "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (9.5, "\"Iran Continues Harassing Vessel Traffic With Three More Strikes\" — scan 29 Dec 2026 14:23 UTC: 3 critical + 2 elevated keyword matches."),
-    "Strait of Malacca": (3.8, "\"China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board\" — scan 29 Dec 2026 14:23 UTC: 1 critical + 2 elevated keyword matches."),
+    "Strait of Hormuz": (9.5, "\"South Korea Approves Small Upgrade for Mideast Naval Mission, Angering Iran\" — scan 30 Dec 2026 13:30 UTC: 2 critical + 2 elevated keyword matches."),
+    "Strait of Malacca": (3.8, "Video: Battery-Electric Supply Boat Sinks off Singapore: \"The Malaysian electric-vessel firm marinEV has confirmed a casualty involving the latest version of…\" — scan 30 Dec 2026 13:30 UTC: 1 critical + 0 elevated keyword matches."),
     "Luzon Strait": (4.0, "No specific advisory mentions for Luzon Strait in current sources."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (7.0, "\"Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms\" — scan 29 Dec 2026 14:23 UTC: 3 critical + 1 elevated keyword matches."),
-    "Panama Canal": (2.8, "\"Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships\" — scan 29 Dec 2026 14:23 UTC: 1 critical + 1 elevated keyword matches."),
+    "Bosphorus Strait": (7.0, "\"Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports\" — scan 30 Dec 2026 13:30 UTC: 2 critical + 0 elevated keyword matches."),
+    "Panama Canal": (2.0, "No specific advisory mentions for Panama Canal in current sources."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
     "Tsugaru Strait": (1.5, "North Korea missile activity in region; Japan-controlled."),
     "Cape Horn": (1.0, "No conflict risk; extreme weather risk only."),
     "Strait of Magellan": (1.0, "Stable, Chile-controlled."),
-    "Danish Straits": (3.8, "Deception at Sea is Moving Above the Task Group: \"Since 2023, first in the Black Sea and now in the Baltic, a seemingly forgotten aspect of naval warfare has experienced a quiet renaissance.…\" — scan 29 Dec 2026 14:23 UTC: 1 critical + 1 elevated keyword matches."),
+    "Danish Straits": (4.5, "\"Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed\" — scan 30 Dec 2026 13:30 UTC: 2 critical + 0 elevated keyword matches."),
 }
 
 

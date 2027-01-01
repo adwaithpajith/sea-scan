@@ -1,18 +1,18 @@
 # conflict.py
-# Auto-updated by GitHub Actions on 2026-12-31 13:46 UTC
+# Auto-updated by GitHub Actions on 2027-01-01 14:21 UTC
 # Sources: MARAD MSCI · Maritime Executive · gCaptain RSS · UKMTO
 # Schedule: Daily at 06:00 UTC
 # DO NOT EDIT MANUALLY
 
 CHOKEPOINT_RISK = {
-    "Bab el-Mandeb": (9.0, "\"Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack\" — scan 31 Dec 2026 13:46 UTC: 3 critical + 2 elevated keyword matches."),
-    "Suez Canal": (3.5, "No specific advisory mentions for Suez Canal in current sources."),
-    "Strait of Hormuz": (10.0, "\"Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes\" — scan 31 Dec 2026 13:46 UTC: 4 critical + 4 elevated keyword matches."),
+    "Bab el-Mandeb": (9.0, "\"Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea\" — scan 01 Jan 2027 14:21 UTC: 3 critical + 1 elevated keyword matches."),
+    "Suez Canal": (4.3, "\"Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise\" — scan 01 Jan 2027 14:21 UTC: 1 critical + 2 elevated keyword matches."),
+    "Strait of Hormuz": (9.5, "\"Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes\" — scan 01 Jan 2027 14:21 UTC: 3 critical + 2 elevated keyword matches."),
     "Strait of Malacca": (3.0, "No specific advisory mentions for Strait of Malacca in current sources."),
-    "Luzon Strait": (4.2, "\"Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait\" — scan 31 Dec 2026 13:46 UTC: 0 critical + 2 elevated keyword matches."),
+    "Luzon Strait": (4.2, "\"Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait\" — scan 01 Jan 2027 14:21 UTC: 0 critical + 1 elevated keyword matches."),
     "Strait of Gibraltar": (1.5, "Stable, NATO presence. No current advisories."),
     "Dover Strait": (1.0, "Stable, heavy naval patrol. No current advisories."),
-    "Bosphorus Strait": (7.0, "\"Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports\" — scan 31 Dec 2026 13:46 UTC: 2 critical + 1 elevated keyword matches."),
+    "Bosphorus Strait": (7.0, "\"Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships\" — scan 01 Jan 2027 14:21 UTC: 2 critical + 0 elevated keyword matches."),
     "Panama Canal": (2.0, "No specific advisory mentions for Panama Canal in current sources."),
     "Cape of Good Hope": (1.0, "No conflict risk. Now primary Asia-Europe default route."),
     "Lombok Strait": (2.0, "Minor piracy risk; generally safe Malacca alternative."),
